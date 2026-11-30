@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160f19" />
+  <meta name="description" content="A little universe made for our four years together." />
+  <title>Our Fourth Chapter ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-image"></div>
+    <div class="intro-shade"></div>
+    <div class="intro-content">
+      <div class="eyebrow"><span class="tiny-heart">♥</span> A LITTLE SURPRISE FOR YOU</div>
+      <p class="intro-pretitle">To my favourite person,</p>
+      <h1>Four years.<br><em>One beautiful</em> story.</h1>
+      <p class="intro-copy">I saved a little corner of the internet just for us.<br>Ready to walk through our memories?</p>
+      <button class="primary-button" id="openSurprise">Open your surprise <span>↗</span></button>
+      <div class="intro-foot">MADE WITH LOVE · SINCE 03 DECEMBER 2022</div>
+    </div>
+    <div class="intro-orbit orbit-one">♡</div>
+    <div class="intro-orbit orbit-two">✦</div>
+  </div>
+
+  <main class="experience hidden" id="experience">
+    <header class="topbar">
+      <a href="#top" class="brand" aria-label="Our Fourth Chapter home"><span class="brand-mark">♡</span> OUR FOURTH CHAPTER</a>
+      <nav class="chapter-nav" aria-label="Chapters">
+        <button class="nav-link active" data-chapter="story"><span>01</span> Our story</button>
+        <button class="nav-link" data-chapter="walk"><span>02</span> Walk with me</button>
+        <button class="nav-link" data-chapter="forever"><span>03</span> Forever</button>
+      </nav>
+      <button class="sound-button" id="musicToggle" aria-label="Toggle music" title="Add your own song as assets/song.mp3">♫ <span>Music</span></button>
+    </header>
+
+    <section class="chapter-panel active-panel" id="storyPanel">
+      <div class="story-backdrop"></div>
+      <div class="story-glow"></div>
+      <div class="story-content">
+        <div class="section-kicker"><span></span> CHAPTER ONE · THE BEGINNING</div>
+        <div class="date-stamp">03 <b>/</b> 12 <b>/</b> 2026</div>
+        <h2>Some stories are<br>worth <em>re-living.</em></h2>
+        <p class="story-lead">Four years ago, I had no idea that one person could become my favourite hello, my safest place, and my happiest little habit.</p>
+        <p class="story-note">Idhu namma story oda next chapter mattum dhaan. The best parts are still waiting for us.</p>
+        <button class="primary-button" id="startWalk">Start our walk <span>→</span></button>
+        <div class="chapter-counter">01 <span>—</span> 03</div>
+      </div>
+      <div class="story-photo-stack">
+        <div class="photo-frame main-frame">
+          <div class="special-badge">✨ 4 YEARS OF MEMORIES</div>
+          <img src="assets/our-story-collage.jpg" alt="Our four years of memories collage" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'" />
+          <div class="photo-placeholder"><span>♡</span><b>Our memories collage</b><small>Replace with your memory</small></div>
+          <div class="photo-caption">four years of us, a million moments ♡</div>
+        </div>
+        <div class="floating-note note-top">every moment with you ✨</div>
+        <div class="floating-note note-bottom">still my favourite story ♡</div>
+      </div>
+      <div class="scroll-hint">SCROLL A LITTLE · DREAM A LOT <span>↓</span></div>
+    </section>
+
+    <section class="chapter-panel walk-panel" id="walkPanel">
+      <div class="walk-background"></div>
+      <div class="walk-overlay"></div>
+      <div class="walk-topline"><span class="live-dot"></span> OUR MEMORY WALK <span class="walk-separator">/</span> <span id="stopNumber">STOP 01 OF 05</span></div>
+      <div class="walk-content">
+        <div class="walk-copy">
+          <div class="section-kicker light-kicker"><span></span> THE PLACES THAT FEEL LIKE US</div>
+          <div class="stop-label" id="stopLabel">OUR VERY FIRST PHOTO</div>
+          <h2 id="stopTitle">The picture where<br><em>it all began.</em></h2>
+          <p id="stopText">Our very first picture together. Back then, I didn't know how deeply you would touch my life, but looking at this photo now, I see the start of my happiest four years.</p>
+          <div class="quote-line" id="stopQuote">“Namma first photo… the moment my whole world started changing.”</div>
+          <div class="walk-actions">
+            <button class="primary-button" id="walkButton">Walk with me <span>→</span></button>
+            <button class="text-button" id="prevButton" disabled>← Go back</button>
+          </div>
+          <div class="walk-progress"><div class="progress-track"><span id="progressFill"></span></div><span id="progressText">01 / 05</span></div>
+        </div>
+        <div class="memory-side">
+          <div class="memory-photo" id="memoryPhotoWrap">
+            <img id="memoryPhoto" src="assets/memory-01.jpg" alt="A memory from our journey" onerror="this.style.display='none'; document.getElementById('memoryPlaceholder').style.display='grid'" />
+            <div class="photo-placeholder dark-placeholder" id="memoryPlaceholder"><span>♡</span><b>Your memory goes here</b><small>Add the matching photo in assets</small></div>
+            <span class="photo-index" id="photoIndex">MEMORY 01</span>
+          </div>
+          <div class="memory-caption"><span>✦</span><span id="memoryCaption">Our very first picture together ♡</span></div>
+          <div class="memory-side-note">P.S. I would choose this day with you, every single time.</div>
+        </div>
+      </div>
+      <div class="floating-hearts" aria-label="Hidden love notes">
+        <button class="heart-hotspot heart-a" data-note="Un kooda irukkura silence kooda enakku comfortable dhaan. ♡" aria-label="Open hidden love note">♡</button>
+        <button class="heart-hotspot heart-b" data-note="Innum evlo places ponaalum, my favourite destination is you. ✨" aria-label="Open hidden love note">♡</button>
+        <button class="heart-hotspot heart-c" data-note="Nee sirikkumbodhu, en day automatically nalla aagidum. ♥" aria-label="Open hidden love note">♡</button>
+      </div>
+      <div class="walk-bottom-note">LOOK AROUND · TAP THE LITTLE HEARTS</div>
+    </section>
+
+    <section class="chapter-panel forever-panel" id="foreverPanel">
+      <div class="forever-stars"></div>
+      <div class="forever-content">
+        <div class="section-kicker"><span></span> CHAPTER THREE · STILL CHOOSING YOU</div>
+        <div class="forever-number">04</div>
+        <h2>Four years down.<br><em>Forever to go.</em></h2>
+        <p class="forever-lead">The dates, the places, the silly jokes, the little fights, the make-ups, the long talks… I wouldn't trade our story for anything.</p>
+        <div class="promise-card">
+          <div class="promise-top">A PROMISE, JUST FOR YOU <span>♡</span></div>
+          <p>“I can't promise every day will be perfect. But I can promise to keep showing up, keep listening, keep laughing with you, and keep choosing us.”</p>
+          <div class="promise-sign">— Sundar</div>
+        </div>
+        <div class="forever-actions">
+          <button class="primary-button" id="openLetter">Open one last thing <span>♡</span></button>
+          <button class="outline-button" id="openGallery">Explore our memories <span>↗</span></button>
+        </div>
+        <div class="anniversary-footer">HAPPY 4TH ANNIVERSARY · 03 DECEMBER 2026</div>
+      </div>
+      <div class="forever-photo">
+        <div class="photo-frame forever-frame">
+          <img src="assets/our-favourite-photo.jpg" alt="Your favourite couple photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'" />
+          <div class="photo-placeholder"><span>♡</span><b>Our favourite photo</b><small>Add your favourite picture</small></div>
+          <div class="photo-caption">my today, tomorrow & always</div>
+        </div>
+        <div class="forever-sticker">4 YEARS<br><span>of us</span></div>
+      </div>
+    </section>
+
+    <footer class="site-footer"><span>BUILT FROM LITTLE MEMORIES</span><span>WITH ALL MY HEART · ♡</span></footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="letterModal" aria-hidden="true">
+    <div class="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close-modal" data-close="letterModal" aria-label="Close">×</button>
+      <div class="letter-flower">✿</div>
+      <div class="section-kicker"><span></span> A LETTER FOR YOU</div>
+      <h2 id="letterTitle">To my <em>forever person,</em></h2>
+      <p>Happy 4 years, my love. Thank you for being part of my every version — the happy one, the confused one, the silly one, and even the difficult one.</p>
+      <p>Un kooda irundha indha 4 years en life la romba special. Namma innum neraya places explore pannanum, neraya photos edukkanum, neraya memories create pannanum. This is not the end of a story. It's just our fourth chapter.</p>
+      <p>And after all this time, my answer is still you. Innikum, naalaikum, eppovume. ♥</p>
+      <div class="letter-sign">Forever yours,<br><strong>Sundar</strong></div>
+      <div class="letter-date">03 · 12 · 2026</div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop gallery-backdrop" id="galleryModal" aria-hidden="true">
+    <div class="gallery-modal" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+      <button class="close-modal" data-close="galleryModal" aria-label="Close">×</button>
+      <div class="section-kicker"><span></span> A FEW FAVOURITE FRAMES</div>
+      <h2 id="galleryTitle">Little pieces of <em>us.</em></h2>
+      <div class="gallery-grid">
+        <figure><img src="assets/memory-01.jpg" alt="Our very first photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>First hello</small></div><figcaption>our very first photo ✨</figcaption></figure>
+        <figure><img src="assets/memory-02.jpg" alt="Memory two" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Cute selfies</small></div><figcaption>cute smiles & filters</figcaption></figure>
+        <figure><img src="assets/memory-03.jpg" alt="Memory three" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Sweet dates</small></div><figcaption>ordinary days, magic feels</figcaption></figure>
+        <figure><img src="assets/memory-04.jpg" alt="Memory four" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Happiness</small></div><figcaption>pure happiness with you</figcaption></figure>
+        <figure><img src="assets/our-favourite-photo.jpg" alt="Favourite memory" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Our favourite</small></div><figcaption>my today, tomorrow & always</figcaption></figure>
+        <figure><img src="assets/memory-05.jpg" alt="Traditional elegance" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Special Day</small></div><figcaption>our traditional best ♡</figcaption></figure>
+        <figure><img src="assets/memory-06.jpg" alt="Silly moments" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Funny & Cute</small></div><figcaption>glasses, giggles & us</figcaption></figure>
+        <figure><img src="assets/memory-07.jpg" alt="Stone backdrop memory" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'"><div class="gallery-placeholder">♡<small>Warm Hug</small></div><figcaption>leaning on you, always</figcaption></figure>
+      </div>
+      <p class="gallery-hint">Replace these frames with your own photos inside the <code>assets</code> folder.</p>
+    </div>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/song.mp4" type="audio/mp4" />
+    <source src="assets/song.m4a" type="audio/mp4" />
+    <source src="assets/song.mp3" type="audio/mpeg" />
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

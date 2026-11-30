@@ -1,0 +1,7 @@
+Please review this existing anniversary microsite and improve it without changing its overall three-chapter concept:
+1. Keep the opening surprise screen, Our Story chapter, interactive Walk With Me memory stops, and Forever chapter.
+2. Keep the site static and dependency-free unless there is a clear reason otherwise.
+3. Make sure it works on mobile and desktop, all buttons work, image fallbacks work, and the browser console has no errors.
+4. Do not invent personal names or relationship events. Keep editable copy in script.js / index.html.
+5. Do not replace or remove the local assets/photos. Preserve the user's local image filenames.
+6. Test the site in a browser preview and report any issues.
